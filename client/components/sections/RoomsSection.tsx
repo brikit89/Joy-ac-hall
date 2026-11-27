@@ -11,12 +11,14 @@ export interface Room {
   features: string[];
   image: string;
   route: string;
+  buttonText?: string;
+  secondaryButtonText?: string;
+  secondaryButtonLink?: string;
 }
 
 interface RoomsSectionProps {
   rooms: Room[];
   title?: string;
-  buttonText?: string;
   sectionId?: string;
   description?: string;
   onRoomSelect?: (roomId: number) => void;
@@ -24,7 +26,6 @@ interface RoomsSectionProps {
 
 const RoomsSection = ({
   rooms,
-  buttonText = "View Room",
   sectionId = "rooms",
   title = "Accommodation Options",
   description = "Choose from budget-friendly dormitory rooms or comfortable family and double rooms near Ramanathaswamy Temple and Pamban Bridge.",
@@ -72,24 +73,41 @@ const RoomsSection = ({
                     {room.name}
                   </h3>
 
-                  <p className="mb-4 text-sm font-medium text-gray-600">
+                  {/* <p className="mb-4 text-sm font-medium text-gray-600">
                     {room.capacity}
-                  </p>
+                  </p> */}
 
                   {/* Price */}
-                  <div className="mb-5 flex flex-wrap items-baseline gap-2">
-                    <span className="text-2xl font-bold text-accent">
+                  {/* <div className="mb-5 flex flex-wrap items-baseline gap-2"> */}
+                  {/* <span className="text-2xl font-bold text-accent">
                       {room.price}
-                    </span>
+                    </span> */}
 
-                    <span className="text-sm text-gray-600">
+                  {/* <span className="text-sm text-gray-600">
                       {room.priceType}
                       {room.priceTypeNote ? ` (${room.priceTypeNote})` : ""}
-                    </span>
-                  </div>
+                    </span> */}
+
+                  {/* <Button
+                      variant="ghost"
+                      asChild
+                      className="w-full  hover:bg-primary/10"
+                    >
+                      <Link
+                        to={room.route}
+                        onClick={() => onRoomSelect?.(room.id)}
+                      >
+                        {buttonText}
+                      </Link>
+                    </Button> */}
+                  {/* </div> */}
 
                   {/* Features */}
-                  <ul className="grid grid-rows-5 grid-flow-col gap-x-8 gap-y-3">
+                  <ul className="grid grid-rows-5 mt-5 sm:grid-flow-col gap-x-8 gap-y-3">
+                    <li className="flex items-start gap-3 text-sm leading-6 text-gray-700">
+                      <span className="shrink-0 font-bold text-accent">✓</span>
+                      <span>{room.capacity}</span>
+                    </li>
                     {room.features.map((feature, index) => (
                       <li
                         key={`${room.id}-${index}`}
@@ -105,7 +123,7 @@ const RoomsSection = ({
                 </div>
 
                 {/* Action Button */}
-                <div className="mt-auto pt-6">
+                <div className="mt-auto pt-6 grid gap-4 md:grid-cols-2">
                   <Button
                     asChild
                     className="w-full bg-primary hover:bg-primary/90"
@@ -114,7 +132,17 @@ const RoomsSection = ({
                       to={room.route}
                       onClick={() => onRoomSelect?.(room.id)}
                     >
-                      {buttonText}
+                      {room.buttonText}
+                    </Link>
+                  </Button>
+
+                  <Button
+                    asChild
+                    variant="ghost"
+                    className="w-full hover:bg-primary/10 border-2 border-gray-400"
+                  >
+                    <Link to={room.secondaryButtonLink}>
+                      {room.secondaryButtonText}
                     </Link>
                   </Button>
                 </div>

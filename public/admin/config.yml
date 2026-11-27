@@ -297,7 +297,27 @@ collections:
           widget: number,
           default: 99,
         }
-      - { name: name, label: "Name", widget: string }
+      - { name: name, label: "Room Name", widget: string }
+      - {
+          name: buttonText,
+          label: "Button Text",
+          widget: string,
+          default: "View Room",
+          required: false,
+        }
+      - {
+          name: secondaryButtonText,
+          label: "Secondary Button Text",
+          widget: string,
+          default: "Enquiry On Pricing",
+          required: false,
+        }
+      - {
+          name: secondaryButtonLink,
+          label: "Secondary Button Link",
+          widget: string,
+          required: false,
+        }
       - {
           name: slug,
           label: "URL slug (e.g. dormitory-hall)",

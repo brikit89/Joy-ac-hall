@@ -98,7 +98,8 @@ export interface RoomData {
   order: number;
   name: string;
   slug: string;
-
+  secondaryButtonText?: string;
+  secondaryButtonLink?: string;
   occupancy: {
     value?: number;
     minValue?: number;
@@ -153,6 +154,8 @@ const renderSection = (section: RoomSection, room: RoomData) => {
           features={section.features}
           image={section.image}
           roomTypes={section.roomTypes}
+          secondaryButtonText={room.secondaryButtonText}
+          secondaryButtonLink={room.secondaryButtonLink}
         />
       );
 

@@ -13,9 +13,10 @@ const RoomPage = () => {
 
   const path = `/rooms/${slug}`;
 
-  const meta =
-    (routesMeta as Record<string, ReturnType<typeof buildRoomMeta>>)[path] ??
-    (room ? buildRoomMeta(room) : null);
+  const routeMeta = (
+    routesMeta as Record<string, Partial<ReturnType<typeof buildRoomMeta>>>
+  )[path];
+  const meta = room ? { ...buildRoomMeta(room), ...routeMeta } : null;
 
   useDocumentMeta(
     room && meta

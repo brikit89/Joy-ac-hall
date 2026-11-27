@@ -32,6 +32,9 @@ interface RoomCard {
   slug: string;
   type?: "joy-ac-hall" | "sha-stay";
   sections?: Array<{ type: string; [key: string]: any }>;
+  buttonText?: string;
+  secondaryButtonText?: string;
+  secondaryButtonLink?: string;
   occupancy?: {
     minValue: number;
     maxValue: number;
@@ -70,7 +73,9 @@ const cmsRooms: RoomCard[] = Object.values(roomModules)
       order: room.order,
       name: room.name,
       slug: room.slug,
-
+      buttonText: room.buttonText,
+      secondaryButtonText: room.secondaryButtonText,
+      secondaryButtonLink: room.secondaryButtonLink,
       capacity:
         featuresSection?.capacity ??
         (room.occupancy
