@@ -48,10 +48,10 @@
     {
       "primaryButtonLabel": "Visit Sha-Stay",
       "showScrollIndicator": false,
-      "secondaryButtonUrl": "/resort",
+      "secondaryButtonUrl": "/homestay",
       "posterImage": "/uploads/hero-800.avif",
-      "secondaryButtonLabel": "Visit Resorts",
-      "subtitle": "Looking for a different stay option? Explore SHA Stays, our welcoming property, with comfortable King and Queen rooms for couples, families and travellers. Discover another way to enjoy your visit to Rameswaram, with a stay that suits your plans and preferences.",
+      "secondaryButtonLabel": "Visit Joy Homestay",
+      "subtitle": "Looking for more stay options in Rameswaram? Explore our other properties, **SHA Resort** and **Joy Homestay**, offering comfortable stays to suit your travel needs.",
       "title": "Accommodation Options",
       "type": "hero",
       "primaryButtonUrl": "/sha-stays"
