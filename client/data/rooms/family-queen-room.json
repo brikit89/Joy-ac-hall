@@ -1,12 +1,12 @@
 {
-  "order": 2,
-  "type":"joy-ac-hall",
   "id": 4,
+  "type": "joy-ac-hall",
+  "order": 2,
   "name": "Family  Room with Private Bathroom( Queen )",
-  "slug": "family-queen-room",
   "buttonText": "View Room",
   "secondaryButtonText": "Enquiry On Pricing",
   "secondaryButtonLink": "https://wa.me/918122445538?text=Hello%20Joy%20AC%20Hall%2C%20I%20would%20like%20to%20enquire%20about%20the%20price%20and%20availability%20of%20the%20Family%20Queen%20Room.%20Could%20you%20please%20share%20the%20details%3F%20Thank%20you.",
+  "slug": "family-queen-room",
   "occupancy": {
     "value": 4,
     "maxValue": 5
@@ -18,7 +18,7 @@
       "bookButtonText": "Book Now",
       "detailsButtonText": "View Details",
       "roomName": "Family Queen Room in Rameswaram – Sleeps 4 Adults",
-      "description": "A comfortable AC family room in Rameswaram with one Queen Bed and one Double Bed, ideal for families and small groups. The room can comfortably accommodate 4 adults, with space for 1 child sharing the Queen Bed. It features a private attached bathroom with shower, Western toilet, wash basin and mirror",
+      "description": "AC family room with 1 Queen Bed, 1 Double Bed, and an attached private bathroom. Accommodates 4 adults + 1 child.",
       "image": "/uploads/family-queen-.jpeg"
     },
     {
