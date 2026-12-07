@@ -1,12 +1,12 @@
 {
-  "order": 1,
-  "type":"joy-ac-hall",
   "id": 5,
+  "type": "joy-ac-hall",
+  "order": 1,
   "name": "Family  Room with Private Bathroom ( King  )",
-  "slug": "family-king-room",
   "buttonText": "View Room",
   "secondaryButtonText": "Enquiry On Pricing",
   "secondaryButtonLink": "https://wa.me/918122445538?text=Hello%20Joy%20AC%20Hall%2C%20I%20would%20like%20to%20enquire%20about%20the%20price%20and%20availability%20of%20the%20Family%20King%20Room.%20Could%20you%20please%20share%20the%20details%3F%20Thank%20you.",
+  "slug": "family-king-room",
   "occupancy": {
     "value": 3,
     "maxValue": 5
@@ -18,7 +18,7 @@
       "bookButtonText": "Book Now",
       "detailsButtonText": "View Details",
       "roomName": "Family King Room in Rameswaram – Sleeps 4 Adults",
-      "description": "Enjoy a comfortable stay in our Family King Room, designed for families and small groups visiting Rameswaram. The room features a spacious King-size mattress, comfortably accommodating up to 3 adults. With additional mattresses, the room can accommodate up to 5 adults, making it a practical option for families travelling together.\nThe room is air-conditioned and equipped with a table, mirror and essential guest facilities. It also includes a private bathroom with a Western-style toilet and wash basin, providing guests with convenient private accommodation.",
+      "description": "AC Family King Room with private bathroom, accommodating up to 3 adults or 5 with extra mattresses.",
       "image": "/uploads/family-king-room.jpeg"
     },
     {
@@ -43,8 +43,8 @@
       "priceTypeNote": "AC",
       "title": "Room Features & Pricing",
       "capacity": "3 GUESTS",
-      "image":"/uploads/family-king-room.jpeg",
       "type": "features",
+      "image": "/uploads/family-king-room.jpeg",
       "features": [
         "1 King  Bed ",
         "1 Double Bed extra",
@@ -116,7 +116,7 @@
       "sectionID": "contact",
       "title": "Book Your Stay",
       "phone": "+918122445538",
-      "whatsappUrl":  "https://wa.me/918122445538?text=Hi%20Joy%20AC%20Hall%2C%20I%20would%20like%20to%20book%20a%20Family%20King%20Room.%20Please%20share%20availability%20and%20pricing."
+      "whatsappUrl": "https://wa.me/918122445538?text=Hi%20Joy%20AC%20Hall%2C%20I%20would%20like%20to%20book%20a%20Family%20King%20Room.%20Please%20share%20availability%20and%20pricing."
     }
   ]
 }
