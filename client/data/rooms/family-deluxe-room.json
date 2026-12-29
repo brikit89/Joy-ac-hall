@@ -23,17 +23,16 @@
       "type": "gallery",
       "title": "Room Gallery",
       "sliderImages": [
+        "/uploads/deluxe-room-104.png",
         "/RoomsImage/FamilyDeluxeRoom/Family%20Deluxe%20hero%20banner.png",
-        "/RoomsImage/FamilyDeluxeRoom/Duplex%20room%20bed%203.png",
-        "/RoomsImage/FamilyDeluxeRoom/Duplex%20room%20bed%204.png",
-        "/RoomsImage/FamilyDeluxeRoom/Duplex%20family%20room%20bathroom.png",
-        "/RoomsImage/FamilyDeluxeRoom/Family%20room%20Heater.png",
+        "/uploads/family-deluxe-queen-.png",
+        "/uploads/deluxe-room-2-king-.png",
+        "/uploads/deluxe-mirror-area.png",
+        "/uploads/bathroom-1.png",
+        "/uploads/deluxe-bathroom-2.png",
         "/RoomsImage/FamilyDeluxeRoom/covered%20parking%20.png"
       ],
-      "sliderVideos": [
-        "https://cdn.builder.io/o/assets%2F9ab187ea44d746dabf821e39227b5937%2Fbf0bf71d75da4c7f921170e18da96927%2Fcompressed?apiKey=9ab187ea44d746dabf821e39227b5937&token=bf0bf71d75da4c7f921170e18da96927&alt=media&optimized=true",
-        "https://cdn.builder.io/o/assets%2F9ab187ea44d746dabf821e39227b5937%2Fc5ed09529210485fa74fbb8528e046f9%2Fcompressed?apiKey=9ab187ea44d746dabf821e39227b5937&token=c5ed09529210485fa74fbb8528e046f9&alt=media&optimized=true"
-      ]
+      "sliderVideos": []
     },
     {
       "priceType": "PER ROOM",
