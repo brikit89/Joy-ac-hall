@@ -19,7 +19,7 @@
       "detailsButtonText": "View Details",
       "roomName": "Family King Room in Rameswaram – Sleeps 4 Adults",
       "description": "AC Family King Room with private bathroom, accommodating up to 3 adults or 5 with extra mattresses.",
-      "image": "/uploads/family-king-room.jpeg"
+      "image": "/uploads/family-king-with-2-cots.png"
     },
     {
       "type": "gallery",
@@ -42,16 +42,16 @@
       "sectionID": "features",
       "priceType": "PER ROOM ",
       "priceNumeric": 2500,
-      "price": "Rs,2500",
+      "price": "Rs,3000",
       "priceTypeNote": "AC",
       "title": "Room Features & Pricing",
       "capacity": "3 GUESTS",
       "type": "features",
-      "image": "/uploads/family-king-room.jpeg",
+      "image": "/uploads/family-king-with-2-cots.png",
       "features": [
         "1 King  Bed ",
-        "1 Double Bed extra",
-        "4 Adults + 1 Child",
+        "1 Double Bed ",
+        "5  Adults ",
         "Air Conditioned",
         "Private Attached Bathroom",
         "Shower",
