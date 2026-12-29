@@ -26,13 +26,16 @@
       "sectionID": "gallery",
       "title": "Room Gallery",
       "sliderImages": [
-        "/uploads/family-king-room.jpeg",
-        "/uploads/family-king-deluxe.jpeg",
-        "/uploads/family-king-room.jpeg",
+        "/uploads/family-king-with-2-cots.png",
+        "/uploads/family-king-room-king-bed.png",
+        "/uploads/family-king-room-double-bed.png",
         "/uploads/bathroom-mirror.jpeg",
         "/uploads/family-king-restroom.jpeg",
         "/uploads/family-king-heater.jpeg",
         "/uploads/covered-parking-joy-ac-hall-rameswaram.png"
+      ],
+      "sliderVideos": [
+        "/uploads/family-king-room-video.mp4"
       ]
     },
     {
