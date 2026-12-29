@@ -8,13 +8,15 @@
   "secondaryButtonLink": "https://wa.me/918122445538?text=Hello%20Joy%20AC%20Hall%2C%20I%20would%20like%20to%20enquire%20about%20the%20price%20and%20availability%20of%20the%20Family%20Deluxe%20Room.%20Could%20you%20please%20share%20the%20details%3F%20Thank%20you.",
   "slug": "family-deluxe-room",
   "occupancy": {
-    "value": 8
+    "value": 10,
+    "minValue": 8,
+    "maxValue": 10
   },
   "sections": [
     {
       "type": "hero",
       "roomName": "Family Deluxe Room",
-      "description": "Spacious Premium Family Room accommodating up to 8 guests, with AC, private attached bathroom, hot water and essential modern amenities. Ideal for families visiting Rameswaram.",
+      "description": "Spacious Premium Family Room accommodating up to 10 guests, with AC, private attached bathroom, hot water and essential modern amenities. Ideal for families visiting Rameswaram.",
       "image": "/RoomsImage/FamilyDeluxeRoom/Family%20Deluxe%20hero%20banner.png",
       "bookButtonText": "Book Now",
       "detailsButtonText": "View Details"
@@ -38,16 +40,17 @@
     },
     {
       "priceType": "PER ROOM",
-      "priceNumeric": 3800,
-      "price": "Rs. 3,800",
+      "priceNumeric": 5500,
+      "price": "Rs. 6000",
       "priceTypeNote": "AC",
       "title": "Room Features & Pricing",
-      "capacity": "8 GUESTS",
+      "capacity": "10 GUESTS",
       "type": "features",
       "image": "/RoomsImage/FamilyDeluxeRoom/Family%20Deluxe%20hero%20banner.png",
       "features": [
-        "Up to 8 Guests",
-        "4 Double Beds",
+        "Up to 10 Guests",
+        "2  King Beds",
+        "1 Queen Bed",
         "Extra Mattresses Available",
         "Air Conditioned ",
         "Private Attached Bathroom ",
