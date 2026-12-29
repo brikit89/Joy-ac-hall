@@ -32,7 +32,9 @@
         "/uploads/deluxe-bathroom-2.png",
         "/RoomsImage/FamilyDeluxeRoom/covered%20parking%20.png"
       ],
-      "sliderVideos": []
+      "sliderVideos": [
+        "/uploads/family-deluxe-room-upgraded.mp4"
+      ]
     },
     {
       "priceType": "PER ROOM",
